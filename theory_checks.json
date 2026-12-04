@@ -1,0 +1,11 @@
+{
+  "sigma2": 0.03117096973635951,
+  "mse_ols": 0.016781070885008083,
+  "lam_hk_bound": 0.06974827787193046,
+  "lam_opt": 1.2154742500762858,
+  "mse_opt": 0.012943206450829293,
+  "mc_max_rel_err": 0.007388072309946231,
+  "all_below_ols_in_hk_region": true,
+  "perturbation_bound_violated": false,
+  "loo_identity_max_abs_err": 8.389122729823839e-14
+}
